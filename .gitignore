@@ -50,3 +50,6 @@ app/.externalNativeBuild/
 .cxx/
 # Python bytecode
 __pycache__/
+
+!/protocol/**/src/bin/
+!/protocol/**/src/bin/**
